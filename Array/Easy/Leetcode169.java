@@ -11,3 +11,27 @@ for(int num : nums){
     return -1;
     }
 }
+
+// optimal solution
+class Solution {
+    public int majorityElement(int[] nums) {
+        
+        int el =0;
+        int count= 0;
+
+        for(int num:nums){
+
+            if(count==0){
+                el=num;
+            }
+
+            if(el==num){
+                count++;
+            }
+            else{
+                count--;
+            }
+        }
+        return el;
+    }
+}
